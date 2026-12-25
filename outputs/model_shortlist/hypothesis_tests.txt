@@ -1,0 +1,263 @@
+Dummy vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 10.231535996439277
+  p-value: 9.364345556595906e-14
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.823050368699895e-12, Holm reject=True, mean RMSE diff=774288.7767935039
+
+Dummy vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: 0.0
+  p-value: 1.0
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=0.0
+
+Dummy bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 4.821757449428565
+  p-value: 1.9706721726296185e-06
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=2.1677393898925805e-05, Holm reject=True, mean residual=407194.81651376147
+
+OLS vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 0.0
+  p-value: 1.0
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=0.0
+
+OLS vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -10.231535996439277
+  p-value: 9.364345556595906e-14
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.823050368699895e-12, Holm reject=True, mean RMSE diff=-774288.7767935039
+
+OLS bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 0.13603267125518687
+  p-value: 0.8918583822796057
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=6684.105374855058
+
+Ridge vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: -0.8684722524569548
+  p-value: 0.3893697366482907
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=-2503.3241212732205
+
+Ridge vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -10.239727870366046
+  p-value: 9.115251843499475e-14
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.823050368699895e-12, Holm reject=True, mean RMSE diff=-776792.100914777
+
+Ridge bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 0.1363985792520204
+  p-value: 0.8915692982575683
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=6701.857716209529
+
+Lasso vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: -0.6988232718003736
+  p-value: 0.4879662863567191
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=-1802.7696896999096
+
+Lasso vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -10.227715183983102
+  p-value: 9.482869849620486e-14
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.823050368699895e-12, Holm reject=True, mean RMSE diff=-776091.5464832039
+
+Lasso bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 0.14068233561328436
+  p-value: 0.8881860208582678
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=6915.114329911751
+
+ElasticNet vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 2.7084910159762527
+  p-value: 0.00928324074868722
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=0.0928324074868722, Holm reject=False, mean RMSE diff=79535.61399920771
+
+ElasticNet vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -11.713590856710168
+  p-value: 8.180439393586009e-16
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.799696666588922e-14, Holm reject=True, mean RMSE diff=-694753.1627942963
+
+ElasticNet bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 0.01574929077532881
+  p-value: 0.9874416242304058
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=836.8512707911774
+
+KNN vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 2.3100252001113253
+  p-value: 0.025140400345491982
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=0.22626360310942784, Holm reject=False, mean RMSE diff=95932.01733999568
+
+KNN vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -10.512292667874885
+  p-value: 3.734511354498695e-14
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=7.842473844447259e-13, Holm reject=True, mean RMSE diff=-678356.7594535081
+
+KNN bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 2.036953051002717
+  p-value: 0.042259653552395575
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=0.3803368819715602, Holm reject=False, mean residual=110830.5504587156
+
+SVR vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 10.231403242675897
+  p-value: 9.368438442233854e-14
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.823050368699895e-12, Holm reject=True, mean RMSE diff=774271.9779589861
+
+SVR vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -8.711375363770516
+  p-value: 1.5940443291819897e-11
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=2.0722576279365867e-10, Holm reject=True, mean RMSE diff=-16.798834517803044
+
+SVR bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 4.821628641898468
+  p-value: 1.9718805821895463e-06
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=2.1677393898925805e-05, Holm reject=True, mean residual=407180.38628489844
+
+RandomForest vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 1.1905433077318555
+  p-value: 0.23956877067819307
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=46994.42471858135
+
+RandomForest vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -8.884333335125046
+  p-value: 8.77434818895684e-12
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.2284087464539577e-10, Holm reject=True, mean RMSE diff=-727294.3520749225
+
+RandomForest bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 0.4509752460108692
+  p-value: 0.6522321062076509
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=23649.09418960246
+
+ExtraTrees vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 2.158117577619422
+  p-value: 0.035846375171374636
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=0.2867710013709971, Holm reject=False, mean RMSE diff=104876.54825241244
+
+ExtraTrees vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -7.790307733426252
+  p-value: 4.002572960030161e-10
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=4.402830256033177e-09, Holm reject=True, mean RMSE diff=-669412.2285410914
+
+ExtraTrees bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: -0.4037969167671338
+  p-value: 0.6865604922730322
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=-22103.330045871564
+
+GradientBoosting vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 1.3819082005029213
+  p-value: 0.1732678578939427
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=59328.619257539234
+
+GradientBoosting vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -9.307336394971236
+  p-value: 2.063666455871885e-12
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=3.095499683807828e-11, Holm reject=True, mean RMSE diff=-714960.1575359645
+
+GradientBoosting bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: 0.3193173441515346
+  p-value: 0.7496391683755756
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=16516.239484550915
+
+HistGradientBoosting vs OLS (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs OLS is zero
+  statistic: 1.6371399269327955
+  p-value: 0.10800852976073382
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=0.7560597083251367, Holm reject=False, mean RMSE diff=73558.43531561323
+
+HistGradientBoosting vs Dummy (Nadeau-Bengio corrected t-test on fold RMSE)
+  H0: mean fold RMSE difference vs Dummy is zero
+  statistic: -8.51446434626688
+  p-value: 3.1564065613778225e-11
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=3.7876878736533867e-10, Holm reject=True, mean RMSE diff=-700730.3414778906
+
+HistGradientBoosting bias (one-sample t-test on 5-fold OOF residuals)
+  H0: mean out-of-fold residual is zero
+  statistic: -0.26626982661779347
+  p-value: 0.7901575729289069
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean residual=-14160.284445074612

@@ -1,0 +1,16 @@
+column,level,median_price,n
+mainroad,no,3220000.0,62
+mainroad,yes,4515000.0,374
+guestroom,no,4110750.0,358
+guestroom,yes,5460000.0,78
+basement,no,4016250.0,280
+basement,yes,4900000.0,156
+hotwaterheating,no,4273500.0,414
+hotwaterheating,yes,4655000.0,22
+airconditioning,no,3885000.0,302
+airconditioning,yes,5670000.0,134
+prefarea,no,4095000.0,334
+prefarea,yes,5425000.0,102
+furnishingstatus,furnished,4830000.0,111
+furnishingstatus,semi-furnished,4529000.0,188
+furnishingstatus,unfurnished,3430000.0,137

@@ -1,0 +1,16 @@
+---
+description: House price regression pipeline with OLS inference
+alwaysApply: true
+---
+
+# Pipeline
+Get data -> EDA (split) -> Data preparation -> Shortlist -> Optimize -> Predict.
+
+- Modules: `src/get_data.py`, `src/eda.py`, `src/data_preparation.py`, `src/ols_model.py`, `src/hypothesis_tests.py`, `src/shortlist.py`, `src/optimize_model.py`, `main.py` (1 = train, else predict).
+- Goals: predict `price` AND explain it with tested statistical evidence.
+- Column meanings are in `data/data_dictionary.md`.
+- Raw data is immutable. Outputs go to `outputs/<step>/`.
+- Functional style, `random_state=42`. Classes only for sklearn-compatible wrappers.
+- Libraries: pandas, numpy, scikit-learn, scipy, statsmodels, joblib.
+- Fit all preprocessing and models on training data only.
+- The test set is used once, after the winner is chosen.

@@ -1,0 +1,13 @@
+---
+description: Cross-validate OLS and ML models with significance tests
+globs: src/shortlist.py
+alwaysApply: false
+---
+
+# Shortlist
+- Models: Dummy, OLS (statsmodels, the reference), Ridge, Lasso, ElasticNet, KNN, SVR, RandomForest, ExtraTrees, GradientBoosting, HistGradientBoosting.
+- Wrap each in the preprocessing Pipeline. CV on train only.
+- Follow `hypothesis-testing.mdc` for splits and tests.
+- Save RMSE (mean, std), MAE, R2, raw and Holm p-values to `outputs/model_shortlist/cv_results.csv`.
+- Keep OLS plus the best 3 other non-dummy models by RMSE.
+- Do not use test data or p-values from test data here.

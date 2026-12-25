@@ -1,0 +1,39 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.704
+Model:                            OLS   Adj. R-squared:                  0.695
+Method:                 Least Squares   F-statistic:                     77.17
+Date:                Fri, 25 Dec 2026   Prob (F-statistic):          9.97e-103
+Time:                        17:33:00   Log-Likelihood:                 101.09
+No. Observations:                 436   AIC:                            -174.2
+Df Residuals:                     422   BIC:                            -117.1
+Df Model:                          13                                         
+Covariance Type:            nonrobust                                         
+===================================================================================================
+                                      coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------
+const                              14.2831      0.048    295.914      0.000      14.188      14.378
+area                             4.805e-05   4.86e-06      9.895      0.000    3.85e-05    5.76e-05
+bedrooms                            0.0203      0.015      1.379      0.168      -0.009       0.049
+bathrooms                           0.1870      0.022      8.378      0.000       0.143       0.231
+stories                             0.0826      0.013      6.153      0.000       0.056       0.109
+parking                             0.0369      0.012      3.063      0.002       0.013       0.061
+mainroad                            0.1119      0.029      3.844      0.000       0.055       0.169
+guestroom                           0.0540      0.027      1.968      0.050    6.52e-05       0.108
+basement                            0.0990      0.023      4.319      0.000       0.054       0.144
+hotwaterheating                     0.1301      0.043      2.991      0.003       0.045       0.216
+airconditioning                     0.1579      0.023      6.930      0.000       0.113       0.203
+prefarea                            0.1257      0.024      5.328      0.000       0.079       0.172
+furnishingstatus_semi-furnished     0.1105      0.022      4.938      0.000       0.067       0.154
+furnishingstatus_furnished          0.1094      0.026      4.171      0.000       0.058       0.161
+==============================================================================
+Omnibus:                        5.409   Durbin-Watson:                   1.944
+Prob(Omnibus):                  0.067   Jarque-Bera (JB):                7.293
+Skew:                          -0.041   Prob(JB):                       0.0261
+Kurtosis:                       3.628   Cond. No.                     3.08e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 3.08e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

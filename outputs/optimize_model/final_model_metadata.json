@@ -1,0 +1,30 @@
+{
+  "selected_model": "OLS_log",
+  "selection_reason": "OLS_log has the lowest nested CV RMSE",
+  "ols_specification": "OLS_log",
+  "ols_log_target": true,
+  "heteroskedastic": true,
+  "winner_info": {
+    "ols_log_target": true
+  },
+  "test_metrics": {
+    "rmse": 1295624.879902054,
+    "mae": 959542.3205516299,
+    "r2": 0.667895835332359,
+    "ols_rmse": 1295624.879902054,
+    "ols_mae": 959542.3205516299,
+    "ols_r2": 0.667895835332359
+  },
+  "wilcoxon": {
+    "statistic": null,
+    "p_value": null,
+    "note": "winner and OLS absolute errors are identical; Wilcoxon is not informative"
+  },
+  "shortlisted_ml_models": [
+    "Ridge",
+    "Lasso",
+    "RandomForest"
+  ],
+  "n_repeats": 10,
+  "search_n_iter": 20
+}

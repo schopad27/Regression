@@ -1,0 +1,19 @@
+---
+description: Regression metrics and classification logic to avoid
+alwaysApply: true
+---
+
+# Metrics
+- Primary: RMSE (`neg_root_mean_squared_error`, lower RMSE is better). Also report MAE and R2.
+- Report all errors in original price units.
+- Always compare with `DummyRegressor(strategy="median")`.
+- Use `KFold(shuffle=True)`, or `RepeatedKFold` for significance tests; never `StratifiedKFold` or `stratify=price`.
+- No `predict_proba`, ROC-AUC, F1, confusion matrix or LabelEncoder on the target.
+- Test a log target with `TransformedTargetRegressor`, so predictions are inverted automatically.
+
+```python
+# BAD: fits and scores on a transformed target
+model.fit(X, np.log1p(y))
+# GOOD
+TransformedTargetRegressor(model, func=np.log1p, inverse_func=np.expm1)
+```

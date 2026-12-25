@@ -1,0 +1,55 @@
+OLS_price vs OLS_log (nested CV, Nadeau-Bengio)
+  H0: mean outer-fold RMSE difference vs OLS is zero
+  statistic: 1.1196322848475753
+  p-value: 0.26832878488040646
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=17057.126809722722
+
+OLS_log vs OLS_log (nested CV, Nadeau-Bengio)
+  H0: mean outer-fold RMSE difference vs OLS is zero
+  statistic: 0.0
+  p-value: 1.0
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=0.0
+
+Ridge vs OLS_log (nested CV, Nadeau-Bengio)
+  H0: mean outer-fold RMSE difference vs OLS is zero
+  statistic: 0.7843988140165513
+  p-value: 0.43658192862711914
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=14000.591262183609
+
+Lasso vs OLS_log (nested CV, Nadeau-Bengio)
+  H0: mean outer-fold RMSE difference vs OLS is zero
+  statistic: 1.074869219458188
+  p-value: 0.28769772975535207
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=17422.218420872494
+
+RandomForest vs OLS_log (nested CV, Nadeau-Bengio)
+  H0: mean outer-fold RMSE difference vs OLS is zero
+  statistic: 1.6466068089416603
+  p-value: 0.10603853326731476
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=0.7422697328712033, Holm reject=False, mean RMSE diff=76694.140523297
+
+Voting vs OLS_log (nested CV, Nadeau-Bengio)
+  H0: mean outer-fold RMSE difference vs OLS is zero
+  statistic: 0.05216400214146552
+  p-value: 0.9586100984364174
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=1087.0062357072602
+
+Stacking vs OLS_log (nested CV, Nadeau-Bengio)
+  H0: mean outer-fold RMSE difference vs OLS is zero
+  statistic: 0.4419813847444267
+  p-value: 0.6604472879534775
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: Holm p=1.0, Holm reject=False, mean RMSE diff=9486.09987039395

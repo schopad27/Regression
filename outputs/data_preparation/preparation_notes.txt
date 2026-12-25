@@ -1,0 +1,8 @@
+Preprocessing is fitted on training folds or the full training set only.
+train_rows: 436
+test_rows_held_out: 109
+numeric: median impute; StandardScaler for ML when scale=True
+OLS: scale=False so coefficients stay in original units
+yes/no: OrdinalEncoder(['no', 'yes'])
+furnishingstatus ML: unfurnished < semi-furnished < furnished
+furnishingstatus OLS: dummies with unfurnished as baseline

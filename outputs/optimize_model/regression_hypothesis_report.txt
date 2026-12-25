@@ -1,0 +1,67 @@
+House price regression hypothesis-testing report
+Target specification: log(price)
+Inference used for coefficients: HC3 robust standard errors
+Alpha: 0.05
+Training data only. Not rejecting H0 does not mean H0 is true.
+
+Overall regression (F-test)
+  H0: all slope coefficients are zero
+  statistic: 77.17083753347826
+  p-value: 9.969054732050953e-103
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: adjusted R2=0.6947841533320465, AIC=-174.17481779553157, BIC=-117.08782638864508
+
+Coefficient t-tests
+  H0 for each feature: the coefficient is zero
+  const: coef=14.2831, se=0.0474393, t=301.1, p=0, 95% CI=(14.1902, 14.3761), decision=reject H0
+  area: coef=4.80527e-05, se=5.1098e-06, t=9.404, p=5.252e-21, 95% CI=(3.80376e-05, 5.80677e-05), decision=reject H0
+  bedrooms: coef=0.0202788, se=0.0156016, t=1.3, p=0.1937, 95% CI=(-0.0102997, 0.0508573), decision=do not reject H0
+  bathrooms: coef=0.186955, se=0.0244772, t=7.638, p=2.208e-14, 95% CI=(0.13898, 0.234929), decision=reject H0
+  stories: coef=0.0825933, se=0.0135003, t=6.118, p=9.482e-10, 95% CI=(0.0561332, 0.109053), decision=reject H0
+  parking: coef=0.0369063, se=0.0127441, t=2.896, p=0.00378, 95% CI=(0.0119283, 0.0618843), decision=reject H0
+  mainroad: coef=0.111925, se=0.0276556, t=4.047, p=5.186e-05, 95% CI=(0.057721, 0.166129), decision=reject H0
+  guestroom: coef=0.0539506, se=0.0281936, t=1.914, p=0.05567, 95% CI=(-0.00130793, 0.109209), decision=do not reject H0
+  basement: coef=0.0990027, se=0.0244243, t=4.053, p=5.047e-05, 95% CI=(0.051132, 0.146873), decision=reject H0
+  hotwaterheating: coef=0.130089, se=0.0586859, t=2.217, p=0.02664, 95% CI=(0.0150669, 0.245111), decision=reject H0
+  airconditioning: coef=0.157919, se=0.0225272, t=7.01, p=2.381e-12, 95% CI=(0.113766, 0.202071), decision=reject H0
+  prefarea: coef=0.125728, se=0.0231876, t=5.422, p=5.886e-08, 95% CI=(0.0802812, 0.171175), decision=reject H0
+  furnishingstatus_semi-furnished: coef=0.110486, se=0.0231773, t=4.767, p=1.87e-06, 95% CI=(0.0650596, 0.155913), decision=reject H0
+  furnishingstatus_furnished: coef=0.109355, se=0.0267856, t=4.083, p=4.454e-05, 95% CI=(0.0568558, 0.161853), decision=reject H0
+
+Linearity (Ramsey RESET)
+  H0: the linear specification is adequate (no omitted nonlinear terms)
+  statistic: 0.4486198539527488
+  p-value: 0.5033582788335712
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+Constant variance (Breusch-Pagan LM)
+  H0: residual variance is constant
+  statistic: 31.576027604198398
+  p-value: 0.002775134387406646
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: F statistic=2.5344848587094457, F p-value=0.002294040635156824
+Normal residuals (Jarque-Bera)
+  H0: residuals are normally distributed
+  statistic: 7.2926070130687775
+  p-value: 0.026087382607673182
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: skew=-0.04113898953367874, kurtosis=3.6282183085017934
+Multicollinearity (VIF)
+  H0: not a formal hypothesis test; VIF > 5 is flagged
+  flagged features: []
+Influence (Cook's distance)
+  H0: not a formal hypothesis test; flag Cook's distance > 4/n = 0.009174311926605505
+  flagged rows: 30 of 436
+  max Cook's distance: 0.04486071591191898
+  note: features and rows are not dropped automatically
+
+Plain-English summary
+  The overall F-test rejects the hypothesis that all slopes are zero, so the predictors jointly explain price.
+  RESET does not reject linearity of the fitted specification.
+  Breusch-Pagan rejects constant variance; HC3 coefficient results are reported.
+  Jarque-Bera rejects normal residuals.
+  VIF flagged features: []
+  Cook's distance flagged 30 training rows. No features or rows were dropped automatically.

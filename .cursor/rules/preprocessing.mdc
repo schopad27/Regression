@@ -1,0 +1,14 @@
+---
+description: Column preprocessing for ML models and OLS
+globs: src/data_preparation.py
+alwaysApply: false
+---
+
+# Preprocessing
+- `build_preprocessor(scale=True)` returns an unfitted `ColumnTransformer`.
+- Numeric: median impute; `StandardScaler` only when `scale=True`.
+- OLS uses `scale=False`, so coefficients stay in original units.
+- yes/no columns: `OrdinalEncoder` with `["no", "yes"]`.
+- `furnishingstatus` for ML: unfurnished < semi-furnished < furnished.
+- `furnishingstatus` for OLS: dummy columns, `unfurnished` as the dropped baseline.
+- Keep readable feature names (`get_feature_names_out`) for the OLS summary.

@@ -1,0 +1,15 @@
+feature,vif,flag_vif_gt_5
+const,1.0,False
+area,1.3101423401386485,False
+bedrooms,1.381721993303789,False
+bathrooms,1.2975364124140467,False
+stories,1.517119847229767,False
+parking,1.2135134650672104,False
+mainroad,1.1849658327608148,False
+guestroom,1.2651053349814478,False
+basement,1.383581083948969,False
+hotwaterheating,1.0385313162631642,False
+airconditioning,1.2668987865634225,False
+prefarea,1.143805367991651,False
+furnishingstatus_semi-furnished,1.4068748691978663,False
+furnishingstatus_furnished,1.4945571222409975,False

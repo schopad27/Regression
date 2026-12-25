@@ -1,0 +1,32 @@
+---
+description: statsmodels OLS and hypothesis testing for model validation
+globs: src/ols_model.py, src/hypothesis_tests.py, src/shortlist.py, src/optimize_model.py
+alwaysApply: false
+---
+
+# Hypothesis testing (alpha = 0.05)
+
+## OLS
+- `OLSRegressor(BaseEstimator, RegressorMixin)` wraps `sm.OLS`; use `sm.add_constant(X, has_constant="add")` in fit and predict.
+- Fit both `price` and `log(price)` specifications. Apply a smearing correction when converting log predictions back.
+- Report coefficients, standard errors, t, p-values, 95% CI, F-test, adjusted R2, AIC, BIC.
+
+## OLS assumptions (training data only)
+| Check | Function |
+|---|---|
+| Linearity | `linear_reset` |
+| Constant variance | `het_breuschpagan` |
+| Normal residuals | `jarque_bera`, Q-Q plot |
+| Multicollinearity | `variance_inflation_factor` (flag > 5) |
+| Influence | Cook's distance (flag > 4/n) |
+
+- If variance is not constant, report `cov_type="HC3"` results.
+- Do not apply these assumption tests to tree, KNN or SVR models.
+- Do not drop features or rows automatically because of a p-value or Cook's distance.
+
+## All models
+- Use the same `RepeatedKFold(n_splits=5, n_repeats=10)` splits for every model.
+- Compare each model with OLS and with Dummy using the Nadeau-Bengio corrected t-test on fold RMSE differences: variance x (1/J + n_test/n_train).
+- Correct p-values with `multipletests(method="holm")`.
+- Test bias with a one-sample t-test on out-of-fold residuals (one prediction per row, from a single 5-fold run).
+- State H0, statistic, p-value and decision for every test. "Not rejected" does not mean H0 is true.

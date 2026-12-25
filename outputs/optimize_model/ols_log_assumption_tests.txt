@@ -1,0 +1,28 @@
+Linearity (Ramsey RESET)
+  H0: the linear specification is adequate (no omitted nonlinear terms)
+  statistic: 0.4486198539527488
+  p-value: 0.5033582788335712
+  decision (alpha=0.05): do not reject H0
+  note: not rejecting H0 does not mean H0 is true
+Constant variance (Breusch-Pagan LM)
+  H0: residual variance is constant
+  statistic: 31.576027604198398
+  p-value: 0.002775134387406646
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: F statistic=2.5344848587094457, F p-value=0.002294040635156824
+Normal residuals (Jarque-Bera)
+  H0: residuals are normally distributed
+  statistic: 7.2926070130687775
+  p-value: 0.026087382607673182
+  decision (alpha=0.05): reject H0
+  note: not rejecting H0 does not mean H0 is true
+  extra: skew=-0.04113898953367874, kurtosis=3.6282183085017934
+Multicollinearity (VIF)
+  H0: not a formal hypothesis test; VIF > 5 is flagged
+  flagged features: []
+Influence (Cook's distance)
+  H0: not a formal hypothesis test; flag Cook's distance > 4/n = 0.009174311926605505
+  flagged rows: 30 of 436
+  max Cook's distance: 0.04486071591191898
+  note: features and rows are not dropped automatically

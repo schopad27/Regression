@@ -1,0 +1,11 @@
+---
+description: Load and validate housing data
+globs: src/get_data.py, main.py
+alwaysApply: false
+---
+
+# Get data
+- Load the CSV without changing values.
+- Fail on: missing columns, missing or non-positive `price`, `area <= 0`, `bedrooms`/`bathrooms`/`stories < 1`, `parking < 0`.
+- Fail on category values not listed in the data dictionary.
+- Report rows, duplicates and nulls to `outputs/get_data/`.

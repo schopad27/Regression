@@ -1,0 +1,2 @@
+area,bedrooms,bathrooms,stories,parking,mainroad,guestroom,basement,hotwaterheating,airconditioning,prefarea,furnishingstatus,prediction,pi_lower,pi_upper
+7420.0,4.0,2.0,3.0,2.0,yes,no,no,no,yes,yes,furnished,8365475.433776696,5668575.39144225,12345461.49615841

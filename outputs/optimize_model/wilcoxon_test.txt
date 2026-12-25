@@ -1,0 +1,6 @@
+Paired Wilcoxon test on test absolute errors
+  H0: the distribution of paired absolute-error differences is symmetric about zero
+  statistic: not computed
+  p-value: not computed
+  decision: not applied because the winner is OLS
+  note: this test is reported only and is never used to reselect the model

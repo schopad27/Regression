@@ -1,0 +1,10 @@
+---
+description: Split first, explore training data only
+globs: src/eda.py
+alwaysApply: false
+---
+
+# EDA
+- `train_test_split(test_size=0.2, random_state=42)`, no stratify.
+- Save `train.csv` and `test.csv`.
+- On train only: describe, skew, numeric correlations, median price per category.

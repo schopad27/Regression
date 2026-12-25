@@ -1,0 +1,15 @@
+---
+description: Tune, validate statistically, evaluate once, save, predict
+globs: src/optimize_model.py
+alwaysApply: false
+---
+
+# Optimize
+- Tune shortlisted ML models with `RandomizedSearchCV`. OLS has no hyperparameters; compare its two target specifications.
+- Also try `VotingRegressor` and `StackingRegressor` with OLS as a member.
+- For significance tests, tune inside each outer training fold (nested CV).
+- Pick the lowest CV RMSE. If it is not significantly better than OLS (Holm p >= 0.05), pick OLS.
+- Refit on train, score test once: RMSE, MAE, R2.
+- On test, compare winner and OLS absolute errors with a paired Wilcoxon test. Report only; never reselect.
+- Always fit and save the OLS summary, coefficient table and assumption tests under `outputs/optimize_model/`, even if OLS does not win.
+- Save `final_model.joblib`. For OLS predictions, also print the 95% prediction interval (state if HC3 or log scale limits it).

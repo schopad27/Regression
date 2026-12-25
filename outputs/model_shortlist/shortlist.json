@@ -1,0 +1,12 @@
+{
+  "shortlist": [
+    "OLS",
+    "Ridge",
+    "Lasso",
+    "RandomForest"
+  ],
+  "n_splits": 5,
+  "n_repeats": 10,
+  "alpha": 0.05,
+  "reference": "OLS"
+}
